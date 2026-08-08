@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aydansı Jewellery</title>
+<style>
+:root{--gold:#c9a227;--dark:#17130d;--cream:#f8f4ea}
+*{box-sizing:border-box} body{margin:0;font-family:Georgia,"Times New Roman",serif;background:var(--cream);color:#241e15}
+header{position:sticky;top:0;z-index:10;background:rgba(248,244,234,.96);backdrop-filter:blur(12px);border-bottom:1px solid #ded4bd}
+.nav{max-width:1200px;margin:auto;padding:20px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{font-size:28px;letter-spacing:3px;font-weight:bold}.logo span{color:var(--gold)}
+nav a{color:#30281c;text-decoration:none;margin:0 10px;font-size:14px;letter-spacing:1px}
+.hero{max-width:1200px;margin:35px auto 20px;padding:70px 30px;border-radius:24px;background:linear-gradient(120deg,#19140d,#4c3a1d);color:white;text-align:center;box-shadow:0 18px 50px #0002}
+.hero h1{font-size:48px;margin:0 0 12px;letter-spacing:4px}.hero p{opacity:.85;font-size:17px}.goldline{width:80px;height:2px;background:var(--gold);margin:22px auto}
+.wrap{max-width:1200px;margin:auto;padding:30px 24px}.section-title{text-align:center;font-size:30px;margin:10px 0 30px}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{background:#fff;border:1px solid #e5dcc8;border-radius:18px;overflow:hidden;box-shadow:0 8px 30px #0000000d;transition:.25s}
+.card:hover{transform:translateY(-6px);box-shadow:0 15px 40px #0002}
+.photo{height:340px;background:#eee;overflow:hidden}.photo img{width:100%;height:100%;object-fit:cover}
+.info{padding:18px}.info h3{margin:0 0 8px;font-size:20px}.desc{font-family:Arial,sans-serif;color:#776f62;font-size:13px;min-height:34px}
+.price{font-family:Arial,sans-serif;font-size:19px;font-weight:bold;margin:14px 0;color:#9b7711}
+button{width:100%;border:0;border-radius:10px;padding:13px;background:var(--dark);color:#fff;cursor:pointer;font-size:14px;letter-spacing:1px}button:hover{background:#9b7711}
+.about{margin:65px 0;padding:45px;border:1px solid #ded4bd;border-radius:20px;text-align:center;background:#fff}
+.about p{max-width:700px;margin:auto;line-height:1.8;color:#665d50}
+footer{text-align:center;padding:35px;background:#17130d;color:#ddd;font-family:Arial,sans-serif;font-size:13px}
+.cart{position:fixed;right:20px;bottom:20px;background:var(--gold);color:#fff;padding:14px 18px;border-radius:999px;box-shadow:0 8px 25px #0003;font-family:Arial,sans-serif;font-weight:bold}
+@media(max-width:800px){.products{grid-template-columns:repeat(2,1fr)}.hero h1{font-size:36px}.nav{flex-direction:column}}
+@media(max-width:520px){.products{grid-template-columns:1fr}.photo{height:360px}nav{display:none}.hero{margin:18px 12px}.wrap{padding:20px 14px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="nav">
+    <div class="logo">AYDANSI <span>JEWELLERY</span></div>
+    <nav><a href="#koleksiyon">KOLEKSİYON</a><a href="#hakkimizda">HAKKIMIZDA</a><a href="#iletisim">İLETİŞİM</a></nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="goldline"></div>
+  <h1>AYDANSI JEWELLERY</h1>
+  <p>Zarafeti detaylarda keşfet.</p>
+  <div class="goldline"></div>
+</section>
+
+<main class="wrap" id="koleksiyon">
+  <h2 class="section-title">Özel Koleksiyon</h2>
+  <div class="products">
+    <article class="card">
+      <div class="photo"><img src="kolye-seti.jpeg" alt="Aydansı kolye ve küpe seti"></div>
+      <div class="info"><h3>Aydansı Zarif Set</h3><div class="desc">Kolye ve küpe uyumuyla özel tasarım set.</div><div class="price">2.999 TL</div><button onclick="add('Aydansı Zarif Set')">SEPETE EKLE</button></div>
+    </article>
+    <article class="card">
+      <div class="photo"><img src="kupe-ok.jpeg" alt="Aydansı ok küpe"></div>
+      <div class="info"><h3>Aydansı Ok Küpe</h3><div class="desc">Minimal ve dikkat çekici uzun küpe.</div><div class="price">2.999 TL</div><button onclick="add('Aydansı Ok Küpe')">SEPETE EKLE</button></div>
+    </article>
+    <article class="card">
+      <div class="photo"><img src="kolye-kus.jpeg" alt="Aydansı kuş kolye"></div>
+      <div class="info"><h3>Aydansı Kuş Kolye</h3><div class="desc">Akışkan formuyla zarif kuş figürü.</div><div class="price">3.999 TL</div><button onclick="add('Aydansı Kuş Kolye')">SEPETE EKLE</button></div>
+    </article>
+    <article class="card">
+      <div class="photo"><img src="kolye-cicek.jpeg" alt="Aydansı çiçek kolye"></div>
+      <div class="info"><h3>Aydansı Çiçek Kolye</h3><div class="desc">Heykelsi çiçek formunda özel parça.</div><div class="price">3.999 TL</div><button onclick="add('Aydansı Çiçek Kolye')">SEPETE EKLE</button></div>
+    </article>
+    <article class="card">
+      <div class="photo"><img src="kolye-gunes.jpeg" alt="Aydansı güneş kolye"></div>
+      <div class="info"><h3>Aydansı Güneş Kolye</h3><div class="desc">Güneş figüründen ilham alan zamansız tasarım.</div><div class="price">2.999 TL</div><button onclick="add('Aydansı Güneş Kolye')">SEPETE EKLE</button></div>
+    </article>
+  </div>
+
+  <section class="about" id="hakkimizda">
+    <h2>AYDANSI HAKKINDA</h2>
+    <p>Aydansı Jewellery; zarif, modern ve karakterli takıları bir araya getiren butik bir koleksiyon vitrini. Her parça stiline küçük ama etkileyici bir dokunuş katmak için seçildi.</p>
+  </section>
+</main>
+
+<footer id="iletisim">© 2026 Aydansı Jewellery · Tüm hakları saklıdır</footer>
+<div class="cart" id="cart">🛍️ Sepet: 0</div>
+
+<script>
+let count=0;
+function add(name){
+  count++;
+  document.getElementById('cart').textContent='🛍️ Sepet: '+count;
+  alert(name+' sepete eklendi!');
+}
+</script>
+</body>
+</html>
